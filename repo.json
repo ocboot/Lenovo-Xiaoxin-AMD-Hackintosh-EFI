@@ -1,0 +1,99 @@
+{
+  "repo": "Lenovo-Xiaoxin-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Xiaoxin AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Xiaoxin AMD (11 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "lenovo",
+    "xiaoxin"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Air 15ARE 2020",
+      "slug": "lenovo-xiao-xin-15are-2020-efi",
+      "title_en": "Lenovo Xiaoxin 15ARE 2020",
+      "folder": "Lenovo-Xiaoxin-15ARE-2020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Air 14+ ACN 2021",
+      "slug": "lenovo-xiaoxin-air-14-plus-acn-2021-efi",
+      "title_en": "Lenovo Xiaoxin Air 14+ ACN 2021 Ryzen",
+      "folder": "Lenovo-Xiaoxin-Air-14-ACN-2021-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Air 14ALC 2021",
+      "slug": "lenovo-xiao-xin-air-14alc-2021-efi",
+      "title_en": "Lenovo Xiaoxin Air 14ALC 2021",
+      "folder": "Lenovo-Xiaoxin-Air-14ALC-2021",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Air 14ARE 2020",
+      "slug": "lenovo-xiaoxin-air-14are-2020-efi",
+      "title_en": "Lenovo XiaoXin Air 14ARE 2020",
+      "folder": "Lenovo-XiaoXin-Air-14ARE-2020",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Air 14ARR 2018",
+      "slug": "lenovo-xiaoxin-air-14arr-efi",
+      "title_en": "Lenovo XiaoXin Air 14ARR",
+      "folder": "Lenovo-XiaoXin-Air-14ARR",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Air 15ALC 2021",
+      "slug": "lenovo-xiao-xin-air-15alc-2021-efi",
+      "title_en": "Lenovo Xiaoxin Air 15ALC 2021",
+      "folder": "Lenovo-Xiaoxin-Air-15ALC-2021",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Pro 13ARE 2020_IdeaPad S540 13ARE",
+      "slug": "lenovo-xiaoxin-pro-13are-ideapad-s540-13are-efi",
+      "title_en": "Lenovo Xiaoxin Pro 13ARE 2020 & IdeaPad S540 13ARE",
+      "folder": "Lenovo-Xiaoxin-Pro-13ARE-2020-IdeaPad-S540-13ARE",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Pro 14ACH 2021",
+      "slug": "lenovo-xiao-xin-pro-14ach-2021-efi",
+      "title_en": "Lenovo Xiaoxin Pro 14ACH 2021",
+      "folder": "Lenovo-Xiaoxin-Pro-14ACH-2021",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Pro 16ACH 2021",
+      "slug": "lenovo-xiao-xin-pro-16ach-2021-efi",
+      "title_en": "Lenovo Xiaoxin Pro 16ACH 2021",
+      "folder": "Lenovo-Xiaoxin-Pro-16ACH-2021",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/Pro 13API 2019",
+      "slug": "lenovo-xiao-xin-pro-13api-2019-efi",
+      "title_en": "Lenovo Xiaoxin Pro-13API 2019",
+      "folder": "Lenovo-Xiaoxin-Pro-13API-2019",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/小新/14API 2019",
+      "slug": "lenovo-xiaoxin-14api-2019-efi",
+      "title_en": "Lenovo XiaoXin-14API Lite 2019",
+      "folder": "Lenovo-XiaoXin-14API-Lite-2019",
+      "version": "1.0.8"
+    }
+  ]
+}
