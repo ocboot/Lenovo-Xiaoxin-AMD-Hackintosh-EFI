@@ -17,17 +17,17 @@
 
 ## Supported Models
 
-- **Lenovo Xiaoxin 15ARE 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-15ARE-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-15are-2020-efi/)
-- **Lenovo Xiaoxin Air 14+ ACN 2021 Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14-ACN-2021-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-air-14-plus-acn-2021-efi/)
-- **Lenovo Xiaoxin Air 14ALC 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14ALC-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-air-14alc-2021-efi/)
-- **Lenovo XiaoXin Air 14ARE 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-XiaoXin-Air-14ARE-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-air-14are-2020-efi/)
-- **Lenovo XiaoXin Air 14ARR** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-XiaoXin-Air-14ARR-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-air-14arr-efi/)
-- **Lenovo Xiaoxin Air 15ALC 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15ALC-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-air-15alc-2021-efi/)
-- **Lenovo Xiaoxin Pro 13ARE 2020 & IdeaPad S540 13ARE** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-13ARE-2020-IdeaPad-S540-13ARE-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-pro-13are-ideapad-s540-13are-efi/)
-- **Lenovo Xiaoxin Pro 14ACH 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-14ACH-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-pro-14ach-2021-efi/)
-- **Lenovo Xiaoxin Pro 16ACH 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-16ACH-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-pro-16ach-2021-efi/)
-- **Lenovo Xiaoxin Pro-13API 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-13API-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-pro-13api-2019-efi/)
-- **Lenovo XiaoXin-14API Lite 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-XiaoXin-14API-Lite-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-14api-2019-efi/)
+- **Lenovo Xiaoxin 15ARE 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-15ARE-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-15are-2020-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 14+ ACN 2021 Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14-ACN-2021-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-air-14-plus-acn-2021-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 14ALC 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-14ALC-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-air-14alc-2021-hackintosh-efi/)
+- **Lenovo XiaoXin Air 14ARE 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-XiaoXin-Air-14ARE-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-air-14are-2020-hackintosh-efi/)
+- **Lenovo XiaoXin Air 14ARR** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-XiaoXin-Air-14ARR-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-air-14arr-hackintosh-efi/)
+- **Lenovo Xiaoxin Air 15ALC 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Air-15ALC-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-air-15alc-2021-hackintosh-efi/)
+- **Lenovo Xiaoxin Pro 13ARE 2020 & IdeaPad S540 13ARE** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-13ARE-2020-IdeaPad-S540-13ARE-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-pro-13are-ideapad-s540-13are-hackintosh-efi/)
+- **Lenovo Xiaoxin Pro 14ACH 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-14ACH-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-pro-14ach-2021-hackintosh-efi/)
+- **Lenovo Xiaoxin Pro 16ACH 2021** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-16ACH-2021-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-pro-16ach-2021-hackintosh-efi/)
+- **Lenovo Xiaoxin Pro-13API 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-Xiaoxin-Pro-13API-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-xiao-xin-pro-13api-2019-hackintosh-efi/)
+- **Lenovo XiaoXin-14API Lite 2019** — [EFI Download](https://github.com/ocboot/Lenovo-Xiaoxin-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-XiaoXin-14API-Lite-2019-EFI.7z) · [Details](https://ocboot.com/lenovo-xiaoxin-14api-2019-hackintosh-efi/)
 
 ## Installation Guide
 
